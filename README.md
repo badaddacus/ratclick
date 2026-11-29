@@ -39,4 +39,4 @@ We aim to follow the privacy laws that apply to Ratclick. Because no personal in
 If a future version changes how Ratclick handles information, we will update this policy before that version is released and change the date at the top.
 
 ## Contact
-Questions? Contact: [your email or contact link here]
+Questions? Contact: [stripchorder@gmail.com](mailto:stripchorder@gmail.com)
